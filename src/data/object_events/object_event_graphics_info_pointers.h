@@ -244,6 +244,20 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Storyteller
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Giddy;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_UnusedMauvilleOldMan1;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_UnusedMauvilleOldMan2;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RivalSapphireMayNormal;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RivalSapphireMayMachBike;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RivalSapphireMayAcroBike;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RivalSapphireMaySurfing;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RivalSapphireMayFieldMove;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SapphireMayNormal;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SapphireMayMachBike;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SapphireMayAcroBike;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SapphireMaySurfing;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SapphireMayFieldMove;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SapphireMayFishing;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SapphireMayWatering;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SapphireMayDecorating;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LinkSapphireMay;
 
 
 const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM_OBJ_EVENT_GFX] = {
@@ -486,6 +500,20 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_LINK_RS_MAY] =              &gObjectEventGraphicsInfo_RubySapphireMay,
     [OBJ_EVENT_GFX_LUGIA] =                    &gObjectEventGraphicsInfo_Lugia,
     [OBJ_EVENT_GFX_HOOH] =                     &gObjectEventGraphicsInfo_HoOh,
+    [OBJ_EVENT_GFX_RIVAL_SAPPHIRE_MAY_NORMAL] =    &gObjectEventGraphicsInfo_RivalSapphireMayNormal,
+    [OBJ_EVENT_GFX_RIVAL_SAPPHIRE_MAY_MACH_BIKE] = &gObjectEventGraphicsInfo_RivalSapphireMayMachBike,
+    [OBJ_EVENT_GFX_RIVAL_SAPPHIRE_MAY_ACRO_BIKE] = &gObjectEventGraphicsInfo_RivalSapphireMayAcroBike,
+    [OBJ_EVENT_GFX_RIVAL_SAPPHIRE_MAY_SURFING] =   &gObjectEventGraphicsInfo_RivalSapphireMaySurfing,
+    [OBJ_EVENT_GFX_RIVAL_SAPPHIRE_MAY_FIELD_MOVE] = &gObjectEventGraphicsInfo_RivalSapphireMayFieldMove,
+    [OBJ_EVENT_GFX_SAPPHIRE_MAY_NORMAL] =      &gObjectEventGraphicsInfo_SapphireMayNormal,
+    [OBJ_EVENT_GFX_SAPPHIRE_MAY_MACH_BIKE] =   &gObjectEventGraphicsInfo_SapphireMayMachBike,
+    [OBJ_EVENT_GFX_SAPPHIRE_MAY_ACRO_BIKE] =   &gObjectEventGraphicsInfo_SapphireMayAcroBike,
+    [OBJ_EVENT_GFX_SAPPHIRE_MAY_SURFING] =     &gObjectEventGraphicsInfo_SapphireMaySurfing,
+    [OBJ_EVENT_GFX_SAPPHIRE_MAY_FIELD_MOVE] =  &gObjectEventGraphicsInfo_SapphireMayFieldMove,
+    [OBJ_EVENT_GFX_SAPPHIRE_MAY_FISHING] =  &gObjectEventGraphicsInfo_SapphireMayFishing,
+    [OBJ_EVENT_GFX_SAPPHIRE_MAY_WATERING] =  &gObjectEventGraphicsInfo_SapphireMayWatering,
+    [OBJ_EVENT_GFX_SAPPHIRE_MAY_DECORATING] =  &gObjectEventGraphicsInfo_SapphireMayDecorating,
+    [OBJ_EVENT_GFX_LINK_SAPPHIRE_MAY] =  &gObjectEventGraphicsInfo_LinkSapphireMay,
 };
 
 const struct ObjectEventGraphicsInfo *const gMauvilleOldManGraphicsInfoPointers[] = {

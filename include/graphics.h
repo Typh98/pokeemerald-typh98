@@ -2962,6 +2962,7 @@ extern const u32 gTrainerFrontPic_Red[];
 extern const u32 gTrainerFrontPic_Leaf[];
 extern const u32 gTrainerFrontPic_RubySapphireBrendan[];
 extern const u32 gTrainerFrontPic_RubySapphireMay[];
+extern const u32 gTrainerFrontPic_SapphireMay[];
 
 extern const u32 gTrainerPalette_Hiker[];
 extern const u32 gTrainerPalette_AquaGruntM[];
@@ -3065,9 +3066,13 @@ extern const u8 gTrainerBackPic_RubySapphireBrendan[];
 extern const u8 gTrainerBackPic_RubySapphireMay[];
 extern const u8 gTrainerBackPic_Wally[];
 extern const u8 gTrainerBackPic_Steven[];
+extern const u8 gTrainerBackPic_SapphireMay[];
 
 extern const u32 gTrainerBackPicPalette_Red[];
 extern const u32 gTrainerBackPicPalette_Leaf[];
+extern const u32 gTrainerBackPicPalette_SapphireMay[];
+extern const u32 gTrainerFrontPicPalette_SapphireMay[];
+
 
 // pokeblock
 extern const u32 gMenuPokeblock_Gfx[];
@@ -3872,6 +3877,8 @@ extern const u32 gBagMaleTiles[];
 extern const u32 gBagFemaleTiles[];
 extern const u32 gBagPalette[];
 extern const u32 gBerryCheckCircle_Gfx[];
+extern const u32 gBagSapphireMayTiles[];
+extern const u32 gBagSapphireMayPalette[];
 
 //intro graphics
 extern const u32 gIntroSparkle_Gfx[];
@@ -3911,6 +3918,8 @@ extern const u32 gIntroMay_Gfx[];
 extern const u16 gIntroPlayer_Pal[];
 extern const u16 gIntroFlygon_Pal[];
 extern const u32 gIntroFlygon_Gfx[];
+extern const u32 gIntroSapphireMay_Gfx[];
+extern const u16 gIntroSapphireMay_Pal[];
 
 // party menu graphics
 extern const u32 gPartyMenuBg_Gfx[];
@@ -5028,6 +5037,9 @@ extern const u16 gObjectEventPal_Brendan[];
 extern const u16 gObjectEventPal_May[];
 extern const u16 gObjectEventPal_RubySapphireBrendan[];
 extern const u16 gObjectEventPal_RubySapphireMay[];
+extern const u16 gObjectEventPal_SapphireMayNormal[];
+extern const u16 gObjectEventPal_SapphireMayFieldMove[];
+
 
 // Mail
 extern const u16 gMailPalette_Orange[];

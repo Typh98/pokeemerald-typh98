@@ -1380,7 +1380,7 @@ static void Task_Scene2_CreateSprites(u8 taskId)
     if (sIntroCharacterGender == MALE)
         LoadCompressedSpriteSheet(gSpriteSheet_IntroBrendan);
     else
-        LoadCompressedSpriteSheet(gSpriteSheet_IntroMay);
+        LoadCompressedSpriteSheet(gSpriteSheet_IntroSapphireMay);
 
     LoadCompressedSpriteSheet(gSpriteSheet_IntroBicycle);
     LoadCompressedSpriteSheet(gSpriteSheet_IntroFlygon);

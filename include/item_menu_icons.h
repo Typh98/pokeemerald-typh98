@@ -6,6 +6,8 @@ extern const struct CompressedSpriteSheet gBagFemaleSpriteSheet;
 extern const struct CompressedSpritePalette gBagPaletteTable;
 extern const struct CompressedSpriteSheet gBerryCheckCircleSpriteSheet;
 extern const struct CompressedSpritePalette gBerryCheckCirclePaletteTable;
+extern const struct CompressedSpriteSheet gBagSapphireMaySpriteSheet;
+extern const struct CompressedSpritePalette gBagSapphireMayPaletteTable;
 
 void RemoveBagSprite(u8 id);
 void AddBagVisualSprite(u8 bagPocketId);

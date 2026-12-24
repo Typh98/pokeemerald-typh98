@@ -826,11 +826,14 @@ static bool8 LoadBagMenu_Graphics(void)
         if (IsWallysBag() == TRUE || gSaveBlock2Ptr->playerGender == MALE)
             LoadCompressedSpriteSheet(&gBagMaleSpriteSheet);
         else
-            LoadCompressedSpriteSheet(&gBagFemaleSpriteSheet);
+            LoadCompressedSpriteSheet(&gBagSapphireMaySpriteSheet);
         gBagMenu->graphicsLoadState++;
         break;
     case 4:
-        LoadCompressedSpritePalette(&gBagPaletteTable);
+        if (IsWallysBag() == TRUE || gSaveBlock2Ptr->playerGender == MALE)
+            LoadCompressedSpritePalette(&gBagPaletteTable);
+        else
+            LoadCompressedSpritePalette(&gBagSapphireMayPaletteTable);
         gBagMenu->graphicsLoadState++;
         break;
     default:

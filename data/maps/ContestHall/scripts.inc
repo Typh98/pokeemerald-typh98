@@ -445,6 +445,6 @@ LilycoveCity_ContestLobby_EventScript_SetPlayerGfxBrendan::
 	return
 
 LilycoveCity_ContestLobby_EventScript_SetPlayerGfxMay::
-	setvar VAR_OBJ_GFX_ID_3, OBJ_EVENT_GFX_RIVAL_MAY_NORMAL
+	setvar VAR_OBJ_GFX_ID_3, OBJ_EVENT_GFX_RIVAL_SAPPHIRE_MAY_NORMAL
 	return
 

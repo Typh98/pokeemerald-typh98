@@ -3039,6 +3039,12 @@ static void SurfFieldEffect_ShowMon(struct Task *task)
     }
 }
 
+// Based on 'GroundEffect_WaterReflection' from 'src/event_object_movement.c'
+void GroundEffect_WaterReflection_Sapphire_May(struct ObjectEvent *objEvent, struct Sprite *sprite)
+{
+    SetUpReflection(objEvent, sprite, FALSE);
+}
+
 static void SurfFieldEffect_JumpOnSurfBlob(struct Task *task)
 {
     struct ObjectEvent *objectEvent;
@@ -3046,6 +3052,10 @@ static void SurfFieldEffect_JumpOnSurfBlob(struct Task *task)
     {
         objectEvent = &gObjectEvents[gPlayerAvatar.objectEventId];
         ObjectEventSetGraphicsId(objectEvent, GetPlayerAvatarGraphicsIdByStateId(PLAYER_AVATAR_STATE_SURFING));
+        
+        // Refresh reflection palette so the normal reflection palette is used instead of the custom field_move one
+        GroundEffect_WaterReflection_Sapphire_May(&gObjectEvents[gPlayerAvatar.objectEventId], &gSprites[gPlayerAvatar.spriteId]);
+
         ObjectEventClearHeldMovementIfFinished(objectEvent);
         ObjectEventSetHeldMovement(objectEvent, GetJumpSpecialMovementAction(objectEvent->movementDirection));
         gFieldEffectArguments[0] = task->tDestX;
@@ -3232,6 +3242,9 @@ static void FlyOutFieldEffect_WaitBirdLeave(struct Task *task)
         task->tTimer = 16;
         SetPlayerAvatarTransitionFlags(PLAYER_AVATAR_FLAG_ON_FOOT);
         ObjectEventSetHeldMovement(&gObjectEvents[gPlayerAvatar.objectEventId], MOVEMENT_ACTION_FACE_LEFT);
+
+        // Refresh reflection palette so the normal reflection palette is used instead of the custom field_move one
+        GroundEffect_WaterReflection_Sapphire_May(&gObjectEvents[gPlayerAvatar.objectEventId], &gSprites[gPlayerAvatar.spriteId]);
     }
 }
 
@@ -3386,6 +3399,10 @@ static void SpriteCB_FlyBirdSwoopDown(struct Sprite *sprite)
     sprite->x2 = Cos(sprite->data[2], 0x8c);
     sprite->y2 = Sin(sprite->data[2], 0x48);
     sprite->data[2] = (sprite->data[2] + 4) & 0xff;
+
+    // Refresh reflection palette so the normal reflection palette is used instead of the custom field_move one
+    GroundEffect_WaterReflection_Sapphire_May(&gObjectEvents[gPlayerAvatar.objectEventId], &gSprites[gPlayerAvatar.spriteId]);
+
     if (sprite->sPlayerSpriteId != MAX_SPRITES)
     {
         struct Sprite *sprite1 = &gSprites[sprite->sPlayerSpriteId];

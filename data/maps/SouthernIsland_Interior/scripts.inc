@@ -40,7 +40,7 @@ SouthernIsland_Interior_EventScript_SetBrendanGfx::
 	return
 
 SouthernIsland_Interior_EventScript_SetMayGfx::
-	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_RIVAL_MAY_NORMAL
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_RIVAL_SAPPHIRE_MAY_NORMAL
 	return
 
 SouthernIsland_Interior_EventScript_TryLatiEncounter::

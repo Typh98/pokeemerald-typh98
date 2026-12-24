@@ -70,6 +70,10 @@ extern const u8 *gStdScripts_End[];
 
 static void CloseBrailleWindow(void);
 
+// This is defined in here so the optimizer can't see its value when compiling
+// script.c.
+void *const gNullScriptPtr = NULL;
+
 static const u8 sScriptConditionTable[COMPARISON_OPERATORS_COUNT][3] =
 {
 //                              <  =  >
@@ -1173,7 +1177,7 @@ bool8 ScrCmd_setobjectmovementtype(struct ScriptContext *ctx)
 
 bool8 ScrCmd_createvobject(struct ScriptContext *ctx)
 {
-    u8 graphicsId = ScriptReadByte(ctx);
+    u16 graphicsId = ScriptReadHalfword(ctx);
     u8 virtualObjId = ScriptReadByte(ctx);
     u16 x = VarGet(ScriptReadHalfword(ctx));
     u32 y = VarGet(ScriptReadHalfword(ctx));

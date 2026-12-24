@@ -438,6 +438,9 @@ static const u16 sBrendanPalette[] = INCGFX_U16("graphics/decorations/brendan.pa
 
 static const u16 sMayPalette[] = INCGFX_U16("graphics/decorations/may.pal", ".gbapal");
 
+static const u16 sSapphireMayPalette[] = INCGFX_U16("graphics/object_events/palettes/sapphire_may_normal.pal", ".gbapal");
+
+
 static const struct YesNoFuncTable sReturnDecorationYesNoFunctions =
 {
     .yesFunc = PutAwayDecoration,
@@ -461,6 +464,12 @@ static const struct SpritePalette sSpritePal_PuttingAwayCursorBrendan =
 static const struct SpritePalette sSpritePal_PuttingAwayCursorMay =
 {
     .data = sMayPalette,
+    .tag = PLACE_DECORATION_PLAYER_TAG,
+};
+
+static const struct SpritePalette sSpritePal_PuttingAwayCursorSapphireMay =
+{
+    .data = sSapphireMayPalette,
     .tag = PLACE_DECORATION_PLAYER_TAG,
 };
 
@@ -1409,7 +1418,7 @@ static void SetUpPlacingDecorationPlayerAvatar(u8 taskId, struct PlaceDecoration
     if (gSaveBlock2Ptr->playerGender == MALE)
         sDecor_CameraSpriteObjectIdx2 = CreateObjectGraphicsSprite(OBJ_EVENT_GFX_BRENDAN_DECORATING, SpriteCallbackDummy, x, 72, 0);
     else
-        sDecor_CameraSpriteObjectIdx2 = CreateObjectGraphicsSprite(OBJ_EVENT_GFX_MAY_DECORATING, SpriteCallbackDummy, x, 72, 0);
+        sDecor_CameraSpriteObjectIdx2 = CreateObjectGraphicsSprite(OBJ_EVENT_GFX_SAPPHIRE_MAY_DECORATING, SpriteCallbackDummy, x, 72, 0);
 
     gSprites[sDecor_CameraSpriteObjectIdx2].oam.priority = 1;
     DestroySprite(&gSprites[sDecor_CameraSpriteObjectIdx1]);
@@ -2313,7 +2322,7 @@ static void SetUpPuttingAwayDecorationPlayerAvatar(void)
     if (gSaveBlock2Ptr->playerGender == MALE)
         sDecor_CameraSpriteObjectIdx2 = CreateObjectGraphicsSprite(OBJ_EVENT_GFX_BRENDAN_DECORATING, SpriteCallbackDummy, 136, 72, 0);
     else
-        sDecor_CameraSpriteObjectIdx2 = CreateObjectGraphicsSprite(OBJ_EVENT_GFX_MAY_DECORATING, SpriteCallbackDummy, 136, 72, 0);
+        sDecor_CameraSpriteObjectIdx2 = CreateObjectGraphicsSprite(OBJ_EVENT_GFX_SAPPHIRE_MAY_DECORATING, SpriteCallbackDummy, 136, 72, 0);
 
     gSprites[sDecor_CameraSpriteObjectIdx2].oam.priority = 1;
     DestroySprite(&gSprites[sDecor_CameraSpriteObjectIdx1]);
@@ -2708,7 +2717,7 @@ static void LoadPlayerSpritePalette(void)
     if (gSaveBlock2Ptr->playerGender == MALE)
         LoadSpritePalette(&sSpritePal_PuttingAwayCursorBrendan);
     else
-        LoadSpritePalette(&sSpritePal_PuttingAwayCursorMay);
+        LoadSpritePalette(&sSpritePal_PuttingAwayCursorSapphireMay);
 }
 
 static void FreePlayerSpritePalette(void)

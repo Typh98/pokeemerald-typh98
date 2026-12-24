@@ -288,3 +288,8 @@ const u8 gTrainerBackPic_Steven[] = INCGFX_U8("graphics/trainers/back_pics/steve
 
 const u32 gTrainerBackPicPalette_Red[] = INCGFX_U32("graphics/trainers/back_pics/red.png", ".gbapal.lz");
 const u32 gTrainerBackPicPalette_Leaf[] = INCGFX_U32("graphics/trainers/back_pics/leaf.png", ".gbapal.lz");
+
+const u32 gTrainerFrontPic_SapphireMay[] = INCGFX_U32("graphics/trainers/front_pics/manga_sapphire_may.png", ".4bpp.lz");
+const u8 gTrainerBackPic_SapphireMay[] = INCGFX_U8("graphics/trainers/back_pics/manga_sapphire_may.png", ".4bpp");
+const u32 gTrainerBackPicPalette_SapphireMay[] = INCGFX_U32("graphics/trainers/palettes/sapphire_may_back_pic.pal", ".gbapal.lz");
+const u32 gTrainerFrontPicPalette_SapphireMay[] = INCGFX_U32("graphics/trainers/palettes/sapphire_may_front_pic.pal", ".gbapal.lz");

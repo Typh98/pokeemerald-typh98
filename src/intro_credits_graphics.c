@@ -22,6 +22,7 @@
 #define TAG_MAY     1003
 #define TAG_FLYGON_LATIOS  1004
 #define TAG_FLYGON_LATIAS  1005
+#define TAG_SAPPHIRE_MAY     1006
 
 // Used for the Clouds/Trees/Houses sprites that pass by in the background
 #define TAG_MOVING_SCENERY 2000
@@ -70,6 +71,8 @@ static const u16 sLatios_Pal[]            = INCGFX_U16("graphics/intro/scene_2/l
 static const u32 sLatios_Gfx[]            = INCGFX_U32("graphics/intro/scene_2/latios.png", ".4bpp.lz");
 static const u16 sLatias_Pal[]            = INCGFX_U16("graphics/intro/scene_2/latias.png", ".gbapal");
 static const u32 sLatias_Gfx[]            = INCGFX_U32("graphics/intro/scene_2/latias.png", ".4bpp.lz");
+static const u16 sSapphireMayCredits_Pal[]        = INCGFX_U16("graphics/intro/scene_2/sapphire_may_credits.png", ".gbapal");
+static const u32 sSapphireMayCredits_Gfx[]        = INCGFX_U32("graphics/intro/scene_2/sapphire_may_credits.png", ".4bpp.lz");
 
 static void SpriteCB_MovingScenery(struct Sprite *sprite);
 static void SpriteCB_Player(struct Sprite *sprite);
@@ -520,7 +523,7 @@ static const struct SpriteTemplate sSpriteTemplate_BrendanBicycle =
 static const struct SpriteTemplate sSpriteTemplate_MayBicycle =
 {
     .tileTag = TAG_BICYCLE,
-    .paletteTag = TAG_MAY,
+    .paletteTag = TAG_BRENDAN,
     .oam = &sOamData_Bicycle,
     .anims = sAnims_Bicycle,
     .images = NULL,
@@ -630,7 +633,7 @@ const struct CompressedSpriteSheet gSpriteSheet_IntroFlygon[] =
 const struct SpritePalette gSpritePalettes_IntroPlayerFlygon[] =
 {
     { .data = gIntroPlayer_Pal, .tag = TAG_BRENDAN },
-    { .data = gIntroPlayer_Pal, .tag = TAG_MAY },
+    { .data = gIntroSapphireMay_Pal, .tag = TAG_SAPPHIRE_MAY },
     { .data = gIntroFlygon_Pal, .tag = TAG_FLYGON_LATIOS },
     { .data = gIntroFlygon_Pal, .tag = TAG_FLYGON_LATIAS },
     {}
@@ -691,9 +694,10 @@ static const struct CompressedSpriteSheet sSpriteSheet_Latias[] =
 const struct SpritePalette gSpritePalettes_Credits[] =
 {
     { .data = sBrendanCredits_Pal, .tag = TAG_BRENDAN },
-    { .data = sMayCredits_Pal,     .tag = TAG_MAY },
+    { .data = sSapphireMayCredits_Pal,     .tag = TAG_SAPPHIRE_MAY },
     { .data = sLatios_Pal,         .tag = TAG_FLYGON_LATIOS },
     { .data = sLatias_Pal,         .tag = TAG_FLYGON_LATIAS },
+    { .data = sSapphireMayCredits_Pal,     .tag = TAG_SAPPHIRE_MAY },
     {}
 };
 
@@ -713,6 +717,47 @@ const struct CompressedSpriteSheet gSpriteSheet_CreditsRivalMay[] =
         .data = sMayCredits_Gfx,
         .size = 0x2000,
         .tag = TAG_MAY
+    },
+    {}
+};
+
+static const struct SpriteTemplate sSpriteTemplate_SapphireMay =
+{
+    .tileTag = TAG_SAPPHIRE_MAY,
+    .paletteTag = TAG_SAPPHIRE_MAY,
+    .oam = &sOamData_Player,
+    .anims = sAnims_Player,
+    .images = NULL,
+    .affineAnims = gDummySpriteAffineAnimTable,
+    .callback = SpriteCB_Player
+};
+
+const struct CompressedSpriteSheet gSpriteSheet_IntroSapphireMay[] =
+{
+    {
+        .data = gIntroSapphireMay_Gfx,
+        .size = 0x2000,
+        .tag = TAG_SAPPHIRE_MAY
+    },
+    {}
+};
+
+const struct CompressedSpriteSheet gSpriteSheet_CreditsRivalSapphireMay[] =
+{
+    {
+        .data = sSapphireMayCredits_Gfx,
+        .size = 0x2000,
+        .tag = TAG_SAPPHIRE_MAY
+    },
+    {}
+};
+
+const struct CompressedSpriteSheet gSpriteSheet_CreditsSapphireMay[] =
+{
+    {
+        .data = sSapphireMayCredits_Gfx,
+        .size = 0x3800,
+        .tag = TAG_SAPPHIRE_MAY
     },
     {}
 };
@@ -1125,7 +1170,7 @@ u8 CreateIntroBrendanSprite(s16 x, s16 y)
 
 u8 CreateIntroMaySprite(s16 x, s16 y)
 {
-    u8 playerSpriteId = CreateSprite(&sSpriteTemplate_May, x, y, 2);
+    u8 playerSpriteId = CreateSprite(&sSpriteTemplate_SapphireMay, x, y, 2);
     u8 bicycleSpriteId = CreateSprite(&sSpriteTemplate_MayBicycle, x, y + 8, 3);
     gSprites[bicycleSpriteId].sPlayerSpriteId = playerSpriteId;
     return playerSpriteId;

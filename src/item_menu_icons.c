@@ -142,6 +142,16 @@ const struct CompressedSpritePalette gBagPaletteTable =
     gBagPalette, TAG_BAG_GFX
 };
 
+const struct CompressedSpriteSheet gBagSapphireMaySpriteSheet =
+{
+    gBagSapphireMayTiles, 0x3000, TAG_BAG_GFX
+};
+
+const struct CompressedSpritePalette gBagSapphireMayPaletteTable =
+{
+    gBagSapphireMayPalette, TAG_BAG_GFX
+};
+
 static const struct SpriteTemplate sBagSpriteTemplate =
 {
     .tileTag = TAG_BAG_GFX,

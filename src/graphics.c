@@ -1136,6 +1136,8 @@ const u32 gSummaryPage_InfoEgg_Tilemap[]      = INCGFX_U32("graphics/summary_scr
 const u32 gBagMaleTiles[] = INCGFX_U32("graphics/bag/bag_male.png", ".4bpp.lz");
 const u32 gBagFemaleTiles[] = INCGFX_U32("graphics/bag/bag_female.png", ".4bpp.lz");
 const u32 gBagPalette[] = INCGFX_U32("graphics/bag/bag.pal", ".gbapal.lz");
+const u32 gBagSapphireMayTiles[] = INCGFX_U32("graphics/bag/bag_rs_female.png", ".4bpp.lz");
+const u32 gBagSapphireMayPalette[] = INCGFX_U32("graphics/bag/bag_rs_female.pal", ".gbapal.lz");
 
 const u32 gBagScreenMale_Pal[] = INCGFX_U32("graphics/bag/menu_male.pal", ".gbapal.lz");
 const u32 gBagScreenFemale_Pal[] = INCGFX_U32("graphics/bag/menu_female.pal", ".gbapal.lz");

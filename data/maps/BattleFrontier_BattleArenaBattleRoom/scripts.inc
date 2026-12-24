@@ -29,7 +29,7 @@ BattleFrontier_BattleArenaBattleRoom_EventScript_SetPlayerGfxMale::
 	return
 
 BattleFrontier_BattleArenaBattleRoom_EventScript_SetPlayerGfxFemale::
-	setvar VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_RIVAL_MAY_NORMAL
+	setvar VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_RIVAL_SAPPHIRE_MAY_NORMAL
 	return
 
 BattleFrontier_BattleArenaBattleRoom_OnFrame:

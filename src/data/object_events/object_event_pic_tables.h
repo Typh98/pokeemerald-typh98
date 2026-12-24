@@ -2172,3 +2172,120 @@ static const struct SpriteFrameImage sPicTable_RubySapphireMay[] = {
     overworld_frame(gObjectEventPic_RubySapphireMayNormal, 2, 4, 7),
     overworld_frame(gObjectEventPic_RubySapphireMayNormal, 2, 4, 8),
 };
+
+static const struct SpriteFrameImage sPicTable_SapphireMayNormal[] = {
+    overworld_frame(gObjectEventPic_SapphireMayNormal, 2, 4, 0),
+    overworld_frame(gObjectEventPic_SapphireMayNormal, 2, 4, 1),
+    overworld_frame(gObjectEventPic_SapphireMayNormal, 2, 4, 2),
+    overworld_frame(gObjectEventPic_SapphireMayNormal, 2, 4, 3),
+    overworld_frame(gObjectEventPic_SapphireMayNormal, 2, 4, 4),
+    overworld_frame(gObjectEventPic_SapphireMayNormal, 2, 4, 5),
+    overworld_frame(gObjectEventPic_SapphireMayNormal, 2, 4, 6),
+    overworld_frame(gObjectEventPic_SapphireMayNormal, 2, 4, 7),
+    overworld_frame(gObjectEventPic_SapphireMayNormal, 2, 4, 8),
+    overworld_frame(gObjectEventPic_SapphireMayRunning, 2, 4, 0),
+    overworld_frame(gObjectEventPic_SapphireMayRunning, 2, 4, 1),
+    overworld_frame(gObjectEventPic_SapphireMayRunning, 2, 4, 2),
+    overworld_frame(gObjectEventPic_SapphireMayRunning, 2, 4, 3),
+    overworld_frame(gObjectEventPic_SapphireMayRunning, 2, 4, 4),
+    overworld_frame(gObjectEventPic_SapphireMayRunning, 2, 4, 5),
+    overworld_frame(gObjectEventPic_SapphireMayRunning, 2, 4, 6),
+    overworld_frame(gObjectEventPic_SapphireMayRunning, 2, 4, 7),
+    overworld_frame(gObjectEventPic_SapphireMayRunning, 2, 4, 8),
+};
+
+static const struct SpriteFrameImage sPicTable_SapphireMayMachBike[] = {
+    overworld_frame(gObjectEventPic_SapphireMayMachBike, 4, 4, 0),
+    overworld_frame(gObjectEventPic_SapphireMayMachBike, 4, 4, 1),
+    overworld_frame(gObjectEventPic_SapphireMayMachBike, 4, 4, 2),
+    overworld_frame(gObjectEventPic_SapphireMayMachBike, 4, 4, 3),
+    overworld_frame(gObjectEventPic_SapphireMayMachBike, 4, 4, 4),
+    overworld_frame(gObjectEventPic_SapphireMayMachBike, 4, 4, 5),
+    overworld_frame(gObjectEventPic_SapphireMayMachBike, 4, 4, 6),
+    overworld_frame(gObjectEventPic_SapphireMayMachBike, 4, 4, 7),
+    overworld_frame(gObjectEventPic_SapphireMayMachBike, 4, 4, 8),
+};
+
+static const struct SpriteFrameImage sPicTable_SapphireMayAcroBike[] = {
+    overworld_frame(gObjectEventPic_SapphireMayAcroBike, 4, 4, 0),
+    overworld_frame(gObjectEventPic_SapphireMayAcroBike, 4, 4, 1),
+    overworld_frame(gObjectEventPic_SapphireMayAcroBike, 4, 4, 2),
+    overworld_frame(gObjectEventPic_SapphireMayAcroBike, 4, 4, 3),
+    overworld_frame(gObjectEventPic_SapphireMayAcroBike, 4, 4, 4),
+    overworld_frame(gObjectEventPic_SapphireMayAcroBike, 4, 4, 5),
+    overworld_frame(gObjectEventPic_SapphireMayAcroBike, 4, 4, 6),
+    overworld_frame(gObjectEventPic_SapphireMayAcroBike, 4, 4, 7),
+    overworld_frame(gObjectEventPic_SapphireMayAcroBike, 4, 4, 8),
+    overworld_frame(gObjectEventPic_SapphireMayAcroBike, 4, 4, 9),
+    overworld_frame(gObjectEventPic_SapphireMayAcroBike, 4, 4, 10),
+    overworld_frame(gObjectEventPic_SapphireMayAcroBike, 4, 4, 11),
+    overworld_frame(gObjectEventPic_SapphireMayAcroBike, 4, 4, 12),
+    overworld_frame(gObjectEventPic_SapphireMayAcroBike, 4, 4, 13),
+    overworld_frame(gObjectEventPic_SapphireMayAcroBike, 4, 4, 14),
+    overworld_frame(gObjectEventPic_SapphireMayAcroBike, 4, 4, 15),
+    overworld_frame(gObjectEventPic_SapphireMayAcroBike, 4, 4, 16),
+    overworld_frame(gObjectEventPic_SapphireMayAcroBike, 4, 4, 17),
+    overworld_frame(gObjectEventPic_SapphireMayAcroBike, 4, 4, 18),
+    overworld_frame(gObjectEventPic_SapphireMayAcroBike, 4, 4, 19),
+    overworld_frame(gObjectEventPic_SapphireMayAcroBike, 4, 4, 20),
+    overworld_frame(gObjectEventPic_SapphireMayAcroBike, 4, 4, 21),
+    overworld_frame(gObjectEventPic_SapphireMayAcroBike, 4, 4, 22),
+    overworld_frame(gObjectEventPic_SapphireMayAcroBike, 4, 4, 23),
+    overworld_frame(gObjectEventPic_SapphireMayAcroBike, 4, 4, 24),
+    overworld_frame(gObjectEventPic_SapphireMayAcroBike, 4, 4, 25),
+    overworld_frame(gObjectEventPic_SapphireMayAcroBike, 4, 4, 26),
+};
+
+static const struct SpriteFrameImage sPicTable_SapphireMaySurfing[] = {
+    overworld_frame(gObjectEventPic_SapphireMaySurfing, 4, 4, 0),
+    overworld_frame(gObjectEventPic_SapphireMaySurfing, 4, 4, 2),
+    overworld_frame(gObjectEventPic_SapphireMaySurfing, 4, 4, 4),
+    overworld_frame(gObjectEventPic_SapphireMaySurfing, 4, 4, 0),
+    overworld_frame(gObjectEventPic_SapphireMaySurfing, 4, 4, 0),
+    overworld_frame(gObjectEventPic_SapphireMaySurfing, 4, 4, 2),
+    overworld_frame(gObjectEventPic_SapphireMaySurfing, 4, 4, 2),
+    overworld_frame(gObjectEventPic_SapphireMaySurfing, 4, 4, 4),
+    overworld_frame(gObjectEventPic_SapphireMaySurfing, 4, 4, 4),
+    overworld_frame(gObjectEventPic_SapphireMaySurfing, 4, 4, 1),
+    overworld_frame(gObjectEventPic_SapphireMaySurfing, 4, 4, 3),
+    overworld_frame(gObjectEventPic_SapphireMaySurfing, 4, 4, 5),
+};
+
+static const struct SpriteFrameImage sPicTable_SapphireMayFieldMove[] = {
+    overworld_frame(gObjectEventPic_SapphireMayFieldMove, 4, 4, 0),
+    overworld_frame(gObjectEventPic_SapphireMayFieldMove, 4, 4, 1),
+    overworld_frame(gObjectEventPic_SapphireMayFieldMove, 4, 4, 2),
+    overworld_frame(gObjectEventPic_SapphireMayFieldMove, 4, 4, 3),
+    overworld_frame(gObjectEventPic_SapphireMayFieldMove, 4, 4, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_SapphireMayFishing[] = {
+    overworld_frame(gObjectEventPic_SapphireMayFishing, 4, 4, 0),
+    overworld_frame(gObjectEventPic_SapphireMayFishing, 4, 4, 1),
+    overworld_frame(gObjectEventPic_SapphireMayFishing, 4, 4, 2),
+    overworld_frame(gObjectEventPic_SapphireMayFishing, 4, 4, 3),
+    overworld_frame(gObjectEventPic_SapphireMayFishing, 4, 4, 4),
+    overworld_frame(gObjectEventPic_SapphireMayFishing, 4, 4, 5),
+    overworld_frame(gObjectEventPic_SapphireMayFishing, 4, 4, 6),
+    overworld_frame(gObjectEventPic_SapphireMayFishing, 4, 4, 7),
+    overworld_frame(gObjectEventPic_SapphireMayFishing, 4, 4, 8),
+    overworld_frame(gObjectEventPic_SapphireMayFishing, 4, 4, 9),
+    overworld_frame(gObjectEventPic_SapphireMayFishing, 4, 4, 10),
+    overworld_frame(gObjectEventPic_SapphireMayFishing, 4, 4, 11),
+};
+
+static const struct SpriteFrameImage sPicTable_SapphireMayWatering[] = {
+    overworld_frame(gObjectEventPic_SapphireMayWatering, 4, 4, 0),
+    overworld_frame(gObjectEventPic_SapphireMayWatering, 4, 4, 2),
+    overworld_frame(gObjectEventPic_SapphireMayWatering, 4, 4, 4),
+    overworld_frame(gObjectEventPic_SapphireMayWatering, 4, 4, 1),
+    overworld_frame(gObjectEventPic_SapphireMayWatering, 4, 4, 1),
+    overworld_frame(gObjectEventPic_SapphireMayWatering, 4, 4, 3),
+    overworld_frame(gObjectEventPic_SapphireMayWatering, 4, 4, 3),
+    overworld_frame(gObjectEventPic_SapphireMayWatering, 4, 4, 5),
+    overworld_frame(gObjectEventPic_SapphireMayWatering, 4, 4, 5),
+};
+
+static const struct SpriteFrameImage sPicTable_SapphireMayDecorating[] = {
+    obj_frame_tiles(gObjectEventPic_SapphireMayDecorating),
+};
