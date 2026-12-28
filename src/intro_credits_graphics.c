@@ -520,7 +520,7 @@ static const struct SpriteTemplate sSpriteTemplate_BrendanBicycle =
 static const struct SpriteTemplate sSpriteTemplate_MayBicycle =
 {
     .tileTag = TAG_BICYCLE,
-    .paletteTag = TAG_MAY,
+    .paletteTag = TAG_BRENDAN,
     .oam = &sOamData_Bicycle,
     .anims = sAnims_Bicycle,
     .images = NULL,
@@ -629,8 +629,8 @@ const struct CompressedSpriteSheet gSpriteSheet_IntroFlygon[] =
 
 const struct SpritePalette gSpritePalettes_IntroPlayerFlygon[] =
 {
-    { .data = gIntroPlayer_Pal, .tag = TAG_BRENDAN },
-    { .data = gIntroPlayer_Pal, .tag = TAG_MAY },
+    { .data = gIntroRubySapphireBrendan_Pal, .tag = TAG_BRENDAN },
+    { .data = gIntroRubySapphireMay_Pal, .tag = TAG_MAY },
     { .data = gIntroFlygon_Pal, .tag = TAG_FLYGON_LATIOS },
     { .data = gIntroFlygon_Pal, .tag = TAG_FLYGON_LATIAS },
     {}

@@ -3911,6 +3911,8 @@ extern const u32 gIntroMay_Gfx[];
 extern const u16 gIntroPlayer_Pal[];
 extern const u16 gIntroFlygon_Pal[];
 extern const u32 gIntroFlygon_Gfx[];
+extern const u16 gIntroRubySapphireBrendan_Pal[];
+extern const u16 gIntroRubySapphireMay_Pal[];
 
 // party menu graphics
 extern const u32 gPartyMenuBg_Gfx[];
