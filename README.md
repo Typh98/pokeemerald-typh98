@@ -1,13 +1,15 @@
 # Pokémon Emerald - Manga Sapphire May
 
-This is a decompilation of Pokémon Emerald that replaces May's sprites with one inspired by her manga counterpart "Sapphire Birch" by mostly adding variables correlated to May. 
+This is a decompilation of Pokémon Emerald that replaces May's sprites with ones inspired by her manga counterpart "Sapphire Birch" by mostly adding variables correlated to May. 
 
 The 65536 OW object limit (u16) changes were used on top of Pret's pokeemerald project:
 https://github.com/pret/pokeemerald/compare/master...ghoulslash:pokeemerald:overworld-expansion
 
-For documentation on the process, see the [wiki](https://github.com/Typh98/pokeemerald-sapphire-may/wiki).
+For documentation on the process, see the [wiki](https://github.com/Typh98/pokeemerald-typh98/wiki/Manga-Sapphire-May).
 
-To set up the repository, see [INSTALL.md](INSTALL.md). Note that AGBCC is already set up.
+To set up the repository, see [INSTALL.md](INSTALL.md).
+
+To download a patch file, see the upload on [hackdex](https://www.hackdex.app/hack/pokemon-emerald-manga-sapphire-may).
 
 Credits to pret for the original pokeemerald source code: [pret.github.io](https://pret.github.io/).
 
