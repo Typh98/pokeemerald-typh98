@@ -830,7 +830,10 @@ static bool8 LoadBagMenu_Graphics(void)
         gBagMenu->graphicsLoadState++;
         break;
     case 4:
-        LoadCompressedSpritePalette(&gBagPaletteTable);
+        if (IsWallysBag() == TRUE || gSaveBlock2Ptr->playerGender == MALE)
+            LoadCompressedSpritePalette(&gBagPaletteTable);
+        else
+            LoadCompressedSpritePalette(&gBagSapphireMayPaletteTable);
         gBagMenu->graphicsLoadState++;
         break;
     default:

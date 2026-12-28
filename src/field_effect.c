@@ -3039,6 +3039,11 @@ static void SurfFieldEffect_ShowMon(struct Task *task)
     }
 }
 
+void GroundEffect_WaterReflection_Sapphire_May(struct ObjectEvent *objEvent, struct Sprite *sprite)
+{
+    SetUpReflection(objEvent, sprite, FALSE);
+}
+
 static void SurfFieldEffect_JumpOnSurfBlob(struct Task *task)
 {
     struct ObjectEvent *objectEvent;
@@ -3046,6 +3051,10 @@ static void SurfFieldEffect_JumpOnSurfBlob(struct Task *task)
     {
         objectEvent = &gObjectEvents[gPlayerAvatar.objectEventId];
         ObjectEventSetGraphicsId(objectEvent, GetPlayerAvatarGraphicsIdByStateId(PLAYER_AVATAR_STATE_SURFING));
+        
+        // Refresh reflection palette so the normal reflection palette is used instead of the custom field_move one
+        GroundEffect_WaterReflection_Sapphire_May(&gObjectEvents[gPlayerAvatar.objectEventId], &gSprites[gPlayerAvatar.spriteId]);
+
         ObjectEventClearHeldMovementIfFinished(objectEvent);
         ObjectEventSetHeldMovement(objectEvent, GetJumpSpecialMovementAction(objectEvent->movementDirection));
         gFieldEffectArguments[0] = task->tDestX;
@@ -3232,6 +3241,7 @@ static void FlyOutFieldEffect_WaitBirdLeave(struct Task *task)
         task->tTimer = 16;
         SetPlayerAvatarTransitionFlags(PLAYER_AVATAR_FLAG_ON_FOOT);
         ObjectEventSetHeldMovement(&gObjectEvents[gPlayerAvatar.objectEventId], MOVEMENT_ACTION_FACE_LEFT);
+        GroundEffect_WaterReflection_Sapphire_May(&gObjectEvents[gPlayerAvatar.objectEventId], &gSprites[gPlayerAvatar.spriteId]);
     }
 }
 
@@ -3322,6 +3332,7 @@ static void StartFlyBirdSwoopDown(u8 spriteId)
     sprite->y = 0;
     sprite->x2 = 0;
     sprite->y2 = 0;
+    GroundEffect_WaterReflection_Sapphire_May(&gObjectEvents[gPlayerAvatar.objectEventId], &gSprites[gPlayerAvatar.spriteId]);
     memset(&sprite->data[0], 0, 8 * sizeof(u16) /* zero all data cells */);
     sprite->sPlayerSpriteId = MAX_SPRITES;
 }

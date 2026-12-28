@@ -360,3 +360,5 @@ const u32 gObjectEventPic_Lugia[] = INCGFX_U32("graphics/object_events/pics/poke
 const u16 gObjectEventPal_Lugia[] = INCGFX_U16("graphics/object_events/palettes/lugia.pal", ".gbapal");
 const u32 gObjectEventPic_HoOh[] = INCGFX_U32("graphics/object_events/pics/pokemon/ho_oh.png", ".4bpp", "-mwidth 4 -mheight 4");
 const u16 gObjectEventPal_HoOh[] = INCGFX_U16("graphics/object_events/palettes/ho_oh.pal", ".gbapal");
+const u16 gObjectEventPal_SapphireMayFieldMove[] = INCGFX_U16("graphics/object_events/palettes/may_field_move.pal", ".gbapal");
+const u16 gObjectEventPal_SapphireMayFieldMoveReflection[] = INCGFX_U16("graphics/object_events/palettes/may_field_move_reflection.pal", ".gbapal");

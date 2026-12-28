@@ -520,7 +520,7 @@ static const struct SpriteTemplate sSpriteTemplate_BrendanBicycle =
 static const struct SpriteTemplate sSpriteTemplate_MayBicycle =
 {
     .tileTag = TAG_BICYCLE,
-    .paletteTag = TAG_MAY,
+    .paletteTag = TAG_BRENDAN,
     .oam = &sOamData_Bicycle,
     .anims = sAnims_Bicycle,
     .images = NULL,
