@@ -1,11 +1,9 @@
-# Pokémon Emerald
+# Pokémon Emerald - Ruby/Sapphire Brendan
 
-This is a decompilation of Pokémon Emerald.
+This is a decompilation of Pokémon Emerald that uses Brendan's Pokémon Ruby & Sapphire sprites (credits to [pokeruby](https://github.com/pret/pokeruby)) by mostly replacing variables correlated to Brendan.
 
-It builds the following ROM:
-
-* [**pokeemerald.gba**](https://datomatic.no-intro.org/index.php?page=show_record&s=23&n=1961) `sha1: f3ae088181bf583e55daf962a92bb46f4f1d07b7`
+For documentation on the process, see the [wiki](https://github.com/Typh98/pokeemerald-typh98/wiki/Ruby-Sapphire-Brendan).
 
 To set up the repository, see [INSTALL.md](INSTALL.md).
 
-For contacts and other pret projects, see [pret.github.io](https://pret.github.io/).
+Credits to pret for the original pokeemerald source code: [pret.github.io](https://pret.github.io/).

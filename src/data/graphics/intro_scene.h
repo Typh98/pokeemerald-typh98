@@ -45,3 +45,4 @@ const u16 gIntroBubbles_Pal[] = INCGFX_U16("graphics/intro/scene_3/bubbles.png",
 
 const u32 gIntroFlygonSilhouette_Gfx[] = INCGFX_U32("graphics/intro/scene_1/flygon.png", ".4bpp.lz");
 const u32 gIntroSparkle_Gfx[] = INCGFX_U32("graphics/intro/scene_1/sparkle.png", ".4bpp.lz");
+const u16 gIntroRubySapphireBrendan_Pal[] = INCGFX_U16("graphics/intro/scene_2/ruby_sapphire_brendan_intro.pal", ".gbapal");
