@@ -3872,6 +3872,7 @@ extern const u32 gBagMaleTiles[];
 extern const u32 gBagFemaleTiles[];
 extern const u32 gBagPalette[];
 extern const u32 gBerryCheckCircle_Gfx[];
+extern const u32 gBagFemalePalette[];
 
 //intro graphics
 extern const u32 gIntroSparkle_Gfx[];
@@ -3911,6 +3912,7 @@ extern const u32 gIntroMay_Gfx[];
 extern const u16 gIntroPlayer_Pal[];
 extern const u16 gIntroFlygon_Pal[];
 extern const u32 gIntroFlygon_Gfx[];
+extern const u16 gIntroRubySapphireMay_Pal[];
 
 // party menu graphics
 extern const u32 gPartyMenuBg_Gfx[];
