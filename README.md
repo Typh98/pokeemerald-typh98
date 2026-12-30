@@ -6,4 +6,6 @@ For documentation on the process, see the [wiki](https://github.com/Typh98/pokee
 
 To set up the repository, see [INSTALL.md](INSTALL.md).
 
+To download a patch file, see the upload on [hackdex](https://www.hackdex.app/hack/pokemon-emerald-rs-brendan-may).
+
 Credits to pret for the original pokeemerald source code: [pret.github.io](https://pret.github.io/).
